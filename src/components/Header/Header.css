@@ -2,6 +2,7 @@
   background-color: rgba(196, 196, 196, 0.01);
   box-shadow: inset 0px -1px 0px rgba(255, 255, 255, 0.2);
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
   max-width: 100%;
   padding: 0;
@@ -22,6 +23,7 @@
   margin-left: 104px;
   color: #ffffff;
   text-decoration: none;
+  width: auto;
 }
 .header__title-saved {
   color: #1a1b22;
@@ -61,7 +63,7 @@
   border-bottom: 3px solid white;
 }
 .header__links-button {
-  background-color: rgba(196, 196, 196, 0.01);
+  background-color: rgba(0, 0, 0, 0);
   color: #fff;
   border-radius: 100px;
   font-family: "Roboto", Arial, Helvetica, sans-serif;
@@ -166,6 +168,8 @@
     right: 16px;
     width: 24px;
     height: 24px;
+    object-fit: cover;
+    background-color: rgba(196, 196, 196, 0);
   }
 
   .header__button-open {

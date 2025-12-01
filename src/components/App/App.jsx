@@ -11,6 +11,7 @@ import SignInPopup from "../PopupWihForm/Form/SingInPopup";
 import SignUpPopup from "../PopupWihForm/Form/SingUpPopup";
 import ProtectedRoute from "../ProtectedRoute";
 import * as auth from "../../utils/auth";
+import { BASE_URL } from "../../utils/auth";
 import newsApi from "../../utils/news-api";
 import NoResults from "../Preloader/NoResults";
 import Preloader from "../Preloader/Preloader";
@@ -32,7 +33,7 @@ const App = () => {
   const navigate = useNavigate();
   const mainApi = new MainBackend({
     // baseUrl: "http://localhost:3000",
-    baseUrl: "https://news-explorer-backend-m2lm.onrender.com",
+    baseUrl: BASE_URL,
     headers: {
       Authorization: `Bearer ${localStorage.getItem("jwt")}`,
       "content-type": "application/json",
@@ -163,7 +164,7 @@ const App = () => {
                     keyword={keyword}
                     hover="Entre para salvar artigos"
                     loggedIn={loggedIn}
-                    mainApi={mainApi} 
+                    mainApi={mainApi}
                   />
                 )}
                 {noResults && <NoResults />}
@@ -181,7 +182,7 @@ const App = () => {
                 <SaveNews
                   headerClick={logout}
                   signInDirect={openSignIn}
-                  mainApi={mainApi} 
+                  mainApi={mainApi}
                   loggedIn={loggedIn}
                   hover=""
                 />
